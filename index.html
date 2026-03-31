@@ -3,18 +3,23 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>Шаблоны</title>
+  <title>Телепорт Хаб</title>
   <script src="https://telegram.org/js/telegram-web-app.js"></script>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <div class="container">
-    <h1>📋 Шаблоны</h1>
-    <p class="subtitle">Выберите шаблон для быстрого старта</p>
-    
-    <div id="templates" class="templates-grid">
-      <!-- Шаблоны подставляются через JS -->
+    <h1>🌀 Пункт управления телепортом</h1>
+    <p class="subtitle">Выберите тариф для доступа к телепорт-сети</p>
+
+    <div id="plans" class="plans-grid">
+      <!-- Тарифы подставляются через JS -->
     </div>
+
+    <section class="features">
+      <h2>💡 Полезные функции для приложения</h2>
+      <ul id="features-list"></ul>
+    </section>
   </div>
 
   <script src="app.js"></script>
